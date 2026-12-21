@@ -179,4 +179,23 @@ text-align: left;
 
 .profile-info { flex: 1; }
 
-.profile
+.profile-info b,
+.profile-info span {
+  display: block;
+}
+
+.profile-info b {
+  font-size: 12px;
+  color: #f2faf7;
+}
+
+.profile-info span {
+  font-size: 10px;
+  color: #9ab7ae;
+  margin-top: 3px;
+}
+
+.main-area {
+  margin-left: 264px;
+  min-height: 100vh;
+}
